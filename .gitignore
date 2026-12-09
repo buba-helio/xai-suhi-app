@@ -1,0 +1,5 @@
+# Deploy mirror of the research repository. The artifacts ARE the payload here,
+# so data/ and outputs/ are deliberately NOT ignored.
+__pycache__/
+*.pyc
+.venv/
